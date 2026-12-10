@@ -22,9 +22,9 @@
 
 | Модуль | Лучшая модель | Основная метрика | Дополнительные метрики | Дата сдачи |
 |--------|---------------|------------------|------------------------|------------|
-| **Модуль 1** | Random Forest (GridSearchCV) / Logistic Regression | **ROC-AUC = 0.8496** (LR: 0.8486) | Accuracy = 0.8045, F1 = 0.7287 (LR) | 2026-12-10 |
-| **Модуль 2** | Lasso (GridSearchCV) | **R² = 0.9097** | RMSE (log) = 0.1234, RMSE = $19 806 | 2026-12-10 |
-| **Модуль 3** | LightGBM (Optuna, 30 trials) | **ROC-AUC = 0.8471** (CV: 0.8493) | Recall = 0.8075, F1 = 0.6233 | 2026-12-10 |
+| **Модуль 1** | Random Forest (GridSearchCV) / Logistic Regression | **ROC-AUC = 0.8496** (LR: 0.8486) | Accuracy = 0.8045, F1 = 0.7287 (LR) | 15.12.26 |
+| **Модуль 2** | Lasso (GridSearchCV) | **R² = 0.9097** | RMSE (log) = 0.1234, RMSE = $19 806 | 15.12.26 |
+| **Модуль 3** | LightGBM (Optuna, 30 trials) | **ROC-AUC = 0.8471** (CV: 0.8493) | Recall = 0.8075, F1 = 0.6233 | 15.12.26 |
 
 ---
 
